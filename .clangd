@@ -1,0 +1,58 @@
+CompileFlags:
+  Add:
+    - -I/home/madalina/Dropbox/work/bin/git_projects/c++/lib_aux_math/include
+    - -I/home/madalina/Dropbox/work/bin/git_projects/c++/lib_aux_math
+    - -I/home/madalina/Dropbox/work/bin/git_projects/c++/lib_aux_math/tests
+    - -I/home/madalina/Dropbox/work/bin/git_projects/c++/lib_aux_math/src
+    - -std=c++20
+    - -isystem
+    - /usr/include/c++/13
+    - -isystem
+    - /usr/include/x86_64-linux-gnu/c++/13
+    - -isystem
+    - /usr/include/c++/13/backward
+    - -isystem
+    - /usr/lib/gcc/x86_64-linux-gnu/13/include
+    - -isystem
+    - /usr/local/include
+    - -isystem
+    - /usr/include/x86_64-linux-gnu
+    - -isystem
+    - /usr/include
+    - -isystem
+    - /home/madalina/Dropbox/work/bin/git_projects/c++/lib_aux_math/include/srt
+    - -isystem
+    - /home/madalina/Dropbox/work/bin/git_projects/c++/lib_aux_math/tests
+    - -isystem
+    - /home/madalina/Dropbox/work/bin/git_projects/c++/lib_aux_math/src
+    - -isystem
+    - -Wall
+    - -Wextra
+    - -Wpedantic
+  CompilationDatabase: build
+
+Index:
+  Background: Build
+
+Diagnostics:
+  ClangTidy:
+    Add: 
+      - readability-*
+#      - performance-*
+#      - modernize-*
+    Remove:
+      - readability-magic-numbers
+      - readability-identifier-naming
+  UnusedIncludes: Strict
+
+InlayHints:
+  Enabled: Yes
+  ParameterNames: Yes
+  DeducedTypes: Yes
+
+
+Hover:
+  ShowAKA: Yes
+
+Completion:
+  AllScopes: Yes
